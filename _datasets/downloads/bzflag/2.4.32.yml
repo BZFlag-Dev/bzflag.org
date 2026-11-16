@@ -1,0 +1,51 @@
+version: 2.4.32
+discussion: 'https://forums.bzflag.org/viewtopic.php?t=21131'
+codename: 'A Narrow Escape'
+changesummary: |
+    This release includes several security fixes that could allow for remote crashes of the game client or the game server. It is suggested for everyone, both players and server operators, to update to this version.
+
+    There's some additional fixes and improvements as well:
+    * A rendering fix for drawInfo/LOD objects
+    * Improved joystick axis scaling
+    * Fixed the joystick rumble setting
+    * Improvements to Wayland support on Linux
+    * Custom flags work correctly when added via zoneflag in a zone
+    * Flag types no longer disappear when used in world weapons
+    * Added support for per-side ricochet on pyramids
+    * Client no longer hangs when resized to be extremely narrow
+
+    The Windows version once again supports Windows 7 (and possibly Vista).
+
+changelog: |
+    * Support new miniupnpc API - Alfredo Tupone
+    * Fix regression that caused drawInfo/LOD rendering issues - Alfredo Tupone
+    * Fix joystick scaling - RighthandSon, Joshua Bodine
+    * Fix joystick rumble setting - Scott Wichser
+    * Work around GLEW issue on Wayland - Scott Wichser
+    * Fix custom flags added via zoneflag in a zone - Scott Wichser
+    * Add support for per-face ricochet on pyramids - Scott Wichser
+    * Fix flag types disappearing when used in world weapons - Scott Wichser
+    * Resolved a memory leak in the c-ares DNS resolution handler - Alfredo Tupone
+    * Fix loading server plugins on macOS - Scott Wichser
+    * Fix client hang if window resized to be very narrow - Scott Wichser
+    * Fix Out-of-Bounds Heap Write in Flag Handlers - Tristan, Alfredo Tupone
+    * Fix TCP length overrun in NetHandler - Andrew Wilke, Scott Wichser
+    * Fix image size overflow in MediaFile::readImage - Andrew Wilke, Scott Wichser
+    * Fix texture download allow list bypass - Andrew Wilke, Scott Wichser
+date: '2026-11-15'
+downloads:
+    windows:
+        - filename: bzflag-@VER@.exe
+          label: 'Windows 7+'
+          sha256: 8beeb3971b7c80c805c431f28af95679ac6496fd73b60f77cb6c04b1af69d54c
+    macos:
+        - filename: BZFlag-@VER@-macOS.zip
+          label: '10.13+ Universal'
+          sha256: 23166216c93b394577d739a12d30457c112afa88d931161d3e426177ec42442c
+    source:
+        - filename: bzflag-@VER@.tar.bz2
+          sha256: 2ab03d0279017784c440c87544b55dea74b0ab8c2e128671f4a0fae3f749fcbc
+        - filename: bzflag-@VER@.tar.gz
+          sha256: 114b2f474997c88c9e69802ad20999a51b6e4b97a3b336931fc1efa968bea852
+        - filename: bzflag-@VER@.zip
+          sha256: bd962b0881b70d5aeac1090bb82310b607ea37c2b07b6f1c730ab337b5a6065f
