@@ -1,16 +1,9 @@
 [
     {
-        "title": "BZFlag 2.4.30 released",
-        "description": "BZFlag 2.4.30 is now available. Download now!",
+        "title": "BZFlag 2.4.32 released",
+        "description": "BZFlag 2.4.32 was released with security fixes. Upgrade your clients and servers!",
         "author": "BZFlag Developers",
-        "pubDate": "Mon Mar 16, 2025 22:11:00 UTC",
-        "version": "0.0"
-    },
-    {
-        "title": "Moving to Libera.Chat IRC",
-        "description": "Due to recent turmoil at Freenode, we have moved our IRC chat channels to Libera.Chat",
-        "author": "BZFlag Developers",
-        "pubDate": "Sat May 29, 2021 21:30:00 UTC",
+        "pubDate": "Sun Nov 16, 2026 03:00:00 UTC",
         "version": "0.0"
     }
 ]
