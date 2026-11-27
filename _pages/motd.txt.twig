@@ -2,7 +2,11 @@
 ---
 {% for motd in data.motd %}
 {{ motd.title }}
+{% if motd.secondLine %}
+{{ motd.secondLine }}
+{% else %}
 Posted by {{ motd.author }} on {{ motd.pubDate }}
+{% endif %}
 {{ motd.description|raw }}
 BZFlag version: {{ motd.version }}
 {% if not loop.last %}
