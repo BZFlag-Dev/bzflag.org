@@ -10,6 +10,6 @@
         "title": "UPGRADE: BZFlag 2.4.32",
         "secondLine": "This fixes security vulnerabilities.",
         "description": "https://download.bzflag.org/upgrade/bzflag-2.4.32-upgrade.exe",
-        "version": "BZFlag version: ^2\\.4\\.([0-9]|1[0-9]|2[0-9]|3[0-1])\\."
+        "version": "^2\\.4\\.([0-9]|1[0-9]|2[0-9]|3[0-1])\\."
     }
 ]
